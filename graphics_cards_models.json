@@ -1,0 +1,32 @@
+{
+  "nvidia": {
+    "geforce": {
+      "rtx_40_series": ["RTX 4090", "RTX 4080", "RTX 4080 Super", "RTX 4070 Ti", "RTX 4070 Ti Super", "RTX 4070", "RTX 4070 Super", "RTX 4060 Ti", "RTX 4060", "RTX 4050"],
+      "rtx_30_series": ["RTX 3090 Ti", "RTX 3090", "RTX 3080 Ti", "RTX 3080", "RTX 3070 Ti", "RTX 3070", "RTX 3060 Ti", "RTX 3060", "RTX 3050", "RTX 3050 Ti"],
+      "rtx_20_series": ["RTX 2080 Ti", "RTX 2080 Super", "RTX 2080", "RTX 2070 Super", "RTX 2070", "RTX 2060 Super", "RTX 2060", "RTX 2050"],
+      "gtx_16_series": ["GTX 1660 Super", "GTX 1660 Ti", "GTX 1660", "GTX 1650 Super", "GTX 1650", "GTX 1630"],
+      "gtx_10_series": ["GTX 1080 Ti", "GTX 1080", "GTX 1070 Ti", "GTX 1070", "GTX 1060", "GTX 1050 Ti", "GTX 1050"],
+      "older_gtx": ["GTX 980 Ti", "GTX 980", "GTX 970", "GTX 960", "GTX 780 Ti", "GTX 780", "GTX 770", "GTX 680"]
+    },
+    "quadro": {
+      "rtx_ad_series": ["RTX 6000 Ada", "RTX 5000 Ada", "RTX 4500 Ada", "RTX 4000 Ada"],
+      "rtx_series": ["RTX A6000", "RTX A5000", "RTX A4500", "RTX A4000", "RTX A3000", "RTX A2000"],
+      "older_quadro": ["Quadro RTX 8000", "Quadro RTX 6000", "Quadro RTX 5000", "Quadro RTX 4000"]
+    }
+  },
+  "amd": {
+    "radeon": {
+      "rx_7000_series": ["RX 7900 XTX", "RX 7900 XT", "RX 7800 XT", "RX 7700 XT", "RX 7600", "RX 7500 XT"],
+      "rx_6000_series": ["RX 6950 XT", "RX 6900 XT", "RX 6800 XT", "RX 6800", "RX 6750 XT", "RX 6700 XT", "RX 6650 XT", "RX 6600 XT", "RX 6600", "RX 6500 XT", "RX 6400"],
+      "rx_5000_series": ["RX 5700 XT", "RX 5700", "RX 5600 XT", "RX 5600", "RX 5500 XT", "RX 5500", "RX 5400", "RX 5300", "RX 570"],
+      "rx_vega_series": ["RX Vega 64", "RX Vega 56", "RX Vega VII", "RX Vega FE"],
+      "rx_400_series": ["RX 580", "RX 570", "RX 560", "RX 550", "RX 540", "RX 480", "RX 470", "RX 460"],
+      "older_radeon": ["R9 Fury X", "R9 Fury", "R9 Nano", "R9 390X", "R9 390", "R9 380X", "R9 380", "R9 290X", "R9 290", "R9 280X", "R9 280", "HD 7970"]
+    },
+    "radeon_pro": {
+      "w7000_series": ["W7900", "W7800", "W7700", "W7600", "W7500"],
+      "w6000_series": ["W6800", "W6600", "W6400"],
+      "older_pro": ["WX 9100", "WX 8200", "WX 7100", "WX 5100", "WX 4100"]
+    }
+  }
+}
